@@ -10,6 +10,6 @@ omarchy-theme-install https://github.com/tungmv/dark-xp-omarchy.git
 ```
 
 Modified version of [ITSZXY/dark-xp-omarchy](https://github.com/ITSZXY/dark-xp-omarchy):
-replaced the default background with four 3840x2160 navy wallpapers
+replaced the default background with seven 3840x2160 navy wallpapers
 (see `CREDITS.md`) and added `preview.png` so the theme shows up in the
 Omarchy theme switcher menu.
